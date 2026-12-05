@@ -281,6 +281,13 @@ export default defineConfig({
                 collapsed: true
               },
               {
+                text: 'کانتینر رجیستری',
+                collapsed: true,
+                items: [
+                  { text: 'نمای کلی', link: '/fa/guides/docker-registry/' },
+                ]
+              },
+              {
                 text: 'میزبانی دامنه',
                 link: '/fa/guides/dns'
               },
@@ -486,6 +493,13 @@ export default defineConfig({
                   }
                 ],
                 collapsed: true
+              },
+              {
+                text: 'Docker Registry',
+                collapsed: true,
+                items: [
+                  { text: 'Overview', link: '/en/guides/docker-registry/' },
+                ]
               },
               {
                 text: 'Domain Hosting',
