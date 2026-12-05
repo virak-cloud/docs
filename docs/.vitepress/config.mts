@@ -285,6 +285,10 @@ export default defineConfig({
                 collapsed: true,
                 items: [
                   { text: 'نمای کلی', link: '/fa/guides/docker-registry/' },
+                  {
+                    text: 'لیست رجیستری‌ها',
+                    link: '/fa/guides/docker-registry/list'
+                  },
                 ]
               },
               {
@@ -499,6 +503,10 @@ export default defineConfig({
                 collapsed: true,
                 items: [
                   { text: 'Overview', link: '/en/guides/docker-registry/' },
+                  {
+                    text: 'Registry List',
+                    link: '/en/guides/docker-registry/list'
+                  },
                 ]
               },
               {
