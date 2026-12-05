@@ -289,6 +289,10 @@ export default defineConfig({
                     text: 'لیست رجیستری‌ها',
                     link: '/fa/guides/docker-registry/list'
                   },
+                  {
+                    text: 'ساخت رجیستری',
+                    link: '/fa/guides/docker-registry/create'
+                  },
                 ]
               },
               {
@@ -506,6 +510,10 @@ export default defineConfig({
                   {
                     text: 'Registry List',
                     link: '/en/guides/docker-registry/list'
+                  },
+                  {
+                    text: 'Create Registry',
+                    link: '/en/guides/docker-registry/create'
                   },
                 ]
               },
