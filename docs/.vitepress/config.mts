@@ -293,6 +293,10 @@ export default defineConfig({
                     text: 'ساخت رجیستری',
                     link: '/fa/guides/docker-registry/create'
                   },
+                  {
+                    text: 'جزئیات و مدیریت',
+                    link: '/fa/guides/docker-registry/details'
+                  },
                 ]
               },
               {
@@ -514,6 +518,10 @@ export default defineConfig({
                   {
                     text: 'Create Registry',
                     link: '/en/guides/docker-registry/create'
+                  },
+                  {
+                    text: 'Details & Management',
+                    link: '/en/guides/docker-registry/details'
                   },
                 ]
               },
