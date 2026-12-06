@@ -281,6 +281,25 @@ export default defineConfig({
                 collapsed: true
               },
               {
+                text: 'کانتینر رجیستری',
+                collapsed: true,
+                items: [
+                  { text: 'نمای کلی', link: '/fa/guides/docker-registry/' },
+                  {
+                    text: 'لیست رجیستری‌ها',
+                    link: '/fa/guides/docker-registry/list'
+                  },
+                  {
+                    text: 'ساخت رجیستری',
+                    link: '/fa/guides/docker-registry/create'
+                  },
+                  {
+                    text: 'جزئیات و مدیریت',
+                    link: '/fa/guides/docker-registry/details'
+                  },
+                ]
+              },
+              {
                 text: 'میزبانی دامنه',
                 link: '/fa/guides/dns'
               },
@@ -486,6 +505,25 @@ export default defineConfig({
                   }
                 ],
                 collapsed: true
+              },
+              {
+                text: 'Docker Registry',
+                collapsed: true,
+                items: [
+                  { text: 'Overview', link: '/en/guides/docker-registry/' },
+                  {
+                    text: 'Registry List',
+                    link: '/en/guides/docker-registry/list'
+                  },
+                  {
+                    text: 'Create Registry',
+                    link: '/en/guides/docker-registry/create'
+                  },
+                  {
+                    text: 'Details & Management',
+                    link: '/en/guides/docker-registry/details'
+                  },
+                ]
               },
               {
                 text: 'Domain Hosting',
