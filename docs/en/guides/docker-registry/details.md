@@ -57,7 +57,7 @@ The **Details** tab displays two cards side by side:
 
 ### Registry Access Credentials
 
-This card holds the credentials required to connect via Docker CLI, Kubernetes, or CI/CD, each with a **Copy** button:
+This card holds the credentials required to connect via Docker CLI, Kubernetes, Docker Compose, or CI/CD pipelines, each with a **Copy** button:
 
 - **Registry Host**
 - **Project Name**

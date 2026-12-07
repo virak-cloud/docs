@@ -10,7 +10,7 @@ Virak Cloud **Docker Registry** provides a private, managed space for storing, v
 - **Ready-to-use credentials and Quickstart**: Once your registry is active, the host address, project name, username, password, and ready-to-copy Docker CLI commands are available in the panel.
 - **Repository and tag management**: Browse repositories, inspect artifacts and container configuration metadata, add new tags, and remove old tags or artifacts directly from the details page.
 - **Non-disruptive plan upgrades**: As your image storage or monthly bandwidth grows, you can upgrade your plan from the details page without recreating the registry.
-- **Direct integration with Virak Cloud infrastructure**: Pull private images directly into your Virak Cloud [Kubernetes clusters](/en/guides/kubernetes/details) and [cloud servers](/en/guides/instances/details).
+- **Works across your infrastructure and tooling**: Pull private images into your Virak Cloud [cloud servers](/en/guides/instances/details), Kubernetes clusters (via `imagePullSecrets`), Docker Compose setups, and CI/CD pipelines.
 
 ## Core Concepts
 

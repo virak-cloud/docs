@@ -297,6 +297,10 @@ export default defineConfig({
                     text: 'جزئیات و مدیریت',
                     link: '/fa/guides/docker-registry/details'
                   },
+                  {
+                    text: 'اتصال با Docker CLI و زیرساخت',
+                    link: '/fa/guides/docker-registry/cli-and-integration'
+                  }
                 ]
               },
               {
@@ -523,6 +527,10 @@ export default defineConfig({
                     text: 'Details & Management',
                     link: '/en/guides/docker-registry/details'
                   },
+                  {
+                    text: 'CLI & Integration',
+                    link: '/en/guides/docker-registry/cli-and-integration'
+                  }
                 ]
               },
               {
